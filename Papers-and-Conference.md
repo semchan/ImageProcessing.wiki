@@ -14,6 +14,16 @@ https://eccv2018.org/
 
 http://www.eccv2016.org/
 
+## CVPR:IEEE Conference on Computer Vision and Pattern Recognition
+
+CVPR是IEEE Conference on Computer Vision and Pattern Recognition的缩写，即IEEE国际计算机视觉与模式识别会议。该会议是由IEEE举办的计算机视觉和模式识别领域的顶级会议。国际计算机视觉与模式识别会议（CVPR）是IEEE一年一度的学术性会议，会议的主要内容是计算机视觉与模式识别技术。CVPR是世界顶级的计算机视觉会议（三大顶会之一，另外两个是ICCV和ECCV），近年来每年有约1500名参加者，收录的论文数量一般300篇左右。本会议每年都会有固定的研讨主题，而每一年都会有公司赞助该会议并获得在会场展示的机会。
+
+http://cvpr2018.thecvf.com/
+
+http://cvpr2017.thecvf.com/
+
+http://cvpr2016.thecvf.com/
+
 
 
 
